@@ -9,7 +9,6 @@ LoTech is a lightweight invoice and work order app built specifically for:
 It helps you manage customers, track vehicles, and stay organized – even when you do not have an internet connection.
 
 👉 **Website:** https://www.lotech.app  
-👉 **Landing page:** https://www.lotech.app/landing  
 
 ---
 
